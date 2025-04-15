@@ -1,0 +1,26 @@
+{
+    "welcome": "Welcome",
+    "products": "Products",
+    "switch_mode": "Switch to {{mode}} Mode",
+    "switch_lang": "Switch to Arabic",
+    "show_reviews": "Show Reviews",
+    "hide_reviews": "Hide Reviews",
+    "customer_reviews": "Customer Reviews",
+    "description": "Description",
+    "brand": "Brand",
+    "category": "Category",
+    "discount": "Discount Percentage",
+    "stock": "Stock",
+    "sku": "SKU",
+    "dimensions": "Dimensions",
+    "warranty": "Warranty Information",
+    "shipping": "Shipping Information",
+    "return": "Return Policy",
+    "min_order": "Minimum Order Quantity",
+    "price": "Price",
+    "rating": "Rating",
+    "reviewer": "Reviewer",
+    "comment": "Comment",
+    "date": "Date"
+  }
+  

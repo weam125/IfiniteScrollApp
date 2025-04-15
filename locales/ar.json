@@ -1,0 +1,26 @@
+{
+    "welcome": "مرحبا",
+    "products": "المنتجات",
+    "switch_mode": "التبديل إلى الوضع {{mode}}",
+    "switch_lang": "التبديل إلى الإنجليزية",
+    "show_reviews": "عرض التقييمات",
+    "hide_reviews": "إخفاء التقييمات",
+    "customer_reviews": "مراجعات العملاء",
+    "description": "الوصف",
+    "brand": "العلامة التجارية",
+    "category": "الفئة",
+    "discount": "نسبة الخصم",
+    "stock": "الكمية المتوفرة",
+    "sku": "رمز المنتج",
+    "dimensions": "الأبعاد",
+    "warranty": "معلومات الضمان",
+    "shipping": "معلومات الشحن",
+    "return": "سياسة الإرجاع",
+    "min_order": "الحد الأدنى للطلب",
+    "price": "السعر",
+    "rating": "التقييم",
+    "reviewer": "المراجع",
+    "comment": "التعليق",
+    "date": "التاريخ"
+  }
+  
